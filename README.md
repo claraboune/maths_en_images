@@ -1,3 +1,3 @@
 # Les maths en images
 
-Pour lancer `hyperbole_animation.py`, installe matplotlib avec `pip install matplotlib`, puis exécute `python hyperbole_animation.py`.
+Pour lancer `prop_bifocale_hyperbole.py`, installe matplotlib avec `pip install matplotlib`, puis exécute `python hyperbole_animation.py`.
